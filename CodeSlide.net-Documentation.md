@@ -81,7 +81,6 @@ Here is a list of appearance keys you can use to modify the properties of your o
 
 | Description | Appearance Key | Value Type | Applicable Shapes | Note |
 | --- | --- | --- | --- | --- |
-
 | Fill color | 'FOREGROUND_COLOR' | Hex string (e.g. '#ffffff', '#f0f') | `Graphic`, `Image`, `Shape`, `Table` |  |
 | Font size | 'FONT_SIZE' | Number | Text |  |
 | Image source | 'IMAGE_URL' | URL string | `Image` |  |
