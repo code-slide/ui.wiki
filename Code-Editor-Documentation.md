@@ -15,7 +15,7 @@ The object(s) will appear on the specified index's occurrence of the current sli
 ## b. Multiple Specific Occurrences
 
 ```markdown
-  <index1, [index2, ..., indexN]> objectId1, [objectId2, ..., objectIdN]
+<index1, [index2, ..., indexN]> objectId1, [objectId2, ..., objectIdN]
 ```
 
 The object(s) will appear on the specified occurrences of the current slide.
