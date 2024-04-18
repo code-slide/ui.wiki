@@ -81,18 +81,18 @@ Here is a list of appearance keys you can use to modify the properties of your o
 
 | Description | Appearance Key | Value Type | Applicable Shapes | Note |
 | --- | --- | --- | --- | --- |
-| Fill color | 'FOREGROUND_COLOR' | Hex string (e.g. '#ffffff', '#f0f') | `Graphic`, `Image`, `Shape`, `Table` |  |
-| Font size | 'FONT_SIZE' | Number | Text |  |
-| Image source | 'IMAGE_URL' | URL string | `Image` |  |
-| Line's left shape | 'LINE_START' | 'None'/'Arrow'/'Triangle' | `Line` |  |
-| Line's right shape | 'LINE_END' | 'None'/'Arrow'/'Triangle' | `Line` |  |
-| Line's type | 'LINE_TYPE' | 'Linear'/'Quadratic' | `Line` |  |
-| Line's diagonal | 'LINE_CURVE' | 'Bottom'/'Top' | `Line` | 'Bottom': main diagonal, 'Top': anti-diagonal |
-| Line's curve pivot | 'LINE_PIVOT' | 'Up'/'Down' | `Line` | Applied only for quadratic line |
+| Fill color | 'FOREGROUND_COLOR' | Hex string (e.g. `'#ffffff'`) | `Graphic`, `Image`, `Shape`, `Table` |  |
+| Font size | 'FONT_SIZE' | Number | `Graphic`, `Image`, `Shape`, `Line`, `Table`, `Textbox` |  |
+| Image source | 'IMAGE_URL' | URL string (e.g. `'https://www.example.com/images/dinosaur.jpg'` | `Image` |  |
+| Line's left shape | 'LINE_START' | `'None'`/`'Arrow'`/`'Triangle'` | `Line` |  |
+| Line's right shape | 'LINE_END' | `'None'`/`'Arrow'`/`'Triangle'` | `Line` |  |
+| Line's type | 'LINE_TYPE' | `'Linear'`/`'Quadratic'` | `Line` |  |
+| Line's diagonal | 'LINE_CURVE' | `'Bottom'`/`'Top'` | `Line` | 'Bottom': main diagonal, 'Top': anti-diagonal |
+| Line's curve pivot | 'LINE_PIVOT' | `'Up'`/`'Down'` | `Line` | Applied only for quadratic line |
 | Reserve aspect ratio | 'ASPECT_RATIO' | Boolean | `Image`, `Graphic` |  |
-| Stroke color | 'STROKE_COLOR' | Hex string (e.g. '#000000') | `Shape`, `Line` |  |
-| Stroke thickness | 'STROKE_THICKNESS' | Positive integer | `Shape`, `Line` |  |
-| SVG raw code | 'SVG_CODE' | String | Graphic |  |
-| Text alignment | 'TEXT_ALIGNMENT' | 'left'/'center'/'right' | `Text` |  |
-| Text color | 'BACKGROUND_COLOR' | Hex string (e.g. '#000000') | `Text` |  |
-| Text content | 'TEXT' | String | `Text` |  |
+| Stroke color | 'STROKE_COLOR' | Hex string (e.g. `'#000000'`) | `Graphic`, `Image`, `Shape`, `Line`, `Table` |  |
+| Stroke thickness | 'STROKE_THICKNESS' | Number | `Graphic`, `Image`, `Shape`, `Line`, `Table` |  |
+| SVG raw code | 'SVG_CODE' | Svg raw string (e.g. `'<svg>...</svg>'` | `Graphic` |  |
+| Text alignment | 'TEXT_ALIGNMENT' | `'left'`/`'center'`/`'right'` | `Graphic`, `Equation`, `Line`, `Shape`, `Table`, `Textbox` |  |
+| Text color | 'BACKGROUND_COLOR' | Hex string (e.g. `'#000000'`) | `Graphic`, `Equation`, `Line`, `Shape`, `Table`, `Textbox` |  |
+| Text content | 'TEXT' | String | `Graphic`, `Equation`, `Line`, `Shape`, `Table`, `Textbox` |  |
