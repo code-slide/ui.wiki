@@ -1,2 +1,2 @@
-- Home
-- Code Editor
+- [Home](https://github.com/code-slide/ui/wiki)
+- [Code Editor](https://github.com/code-slide/ui/wiki/Code-Editor)
