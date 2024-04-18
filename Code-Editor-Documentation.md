@@ -1,4 +1,4 @@
-Welcome to the CodeSlide.net documentation. This guide will help you understand how to use coding to create dynamic and engaging presentations with ease.
+Welcome to the CodeSlide.net documentation for Code Editor. This guide will help you understand how to use coding to create dynamic and engaging presentations with ease.
 
 # 1. Setting Object Occurrences
 
