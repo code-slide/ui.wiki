@@ -1,10 +1,13 @@
-Welcome to the CodeSlide.net documentation for Code Editor. This guide will help you understand how to use coding to create dynamic and engaging presentations with ease.
+## Contents
 
-# 1. Setting Object Occurrences
+1. [Setting Object Occurrences](#setting-object-occurrences)
+2. [Modifying Occurrences' Appearance](#modifying-an-occurrences-appearance)
+
+# Setting Object Occurrences
 
 In CodeSlide.net, you can control when and how objects appear on your slides with simple syntax. Here are the methods you can use:
 
-## a. Single Occurrence
+### Single Occurrence
 
 ```markdown
 <index> objectId1, [objectId2, ..., objectIdN]
@@ -12,7 +15,7 @@ In CodeSlide.net, you can control when and how objects appear on your slides wit
 
 The object(s) will appear on the specified index's occurrence of the current slide. `objectId1` is mandatory, while `objectId2` to `objectIdN` are optional.
 
-## b. Multiple Specific Occurrences
+### Multiple Specific Occurrences
 
 ```markdown
 <index1, [index2, ..., indexN]> objectId1, [objectId2, ..., objectIdN]
@@ -20,7 +23,7 @@ The object(s) will appear on the specified index's occurrence of the current sli
 
 The object(s) will appear on the specified occurrences of the current slide.
 
-## c. Continuous Occurrence
+### Continuous Occurrence
 
 ```markdown
 <index-> objectId1, [objectId2, ..., objectIdN]
@@ -28,7 +31,7 @@ The object(s) will appear on the specified occurrences of the current slide.
 
 The object(s) will appear from the specified index's occurrence to the last occurrence of the current slide.
 
-## d. Range of Occurrences
+### Range of Occurrences
 
 ```markdown
 <indexFrom-indexTo> objectId1, [objectId2, ..., objectIdN]
@@ -36,7 +39,7 @@ The object(s) will appear from the specified index's occurrence to the last occu
 
 The object(s) will appear from the `indexFrom` occurrence to the `indexTo` occurrence (inclusive) of the current slide.
 
-## e. Incorporation with Python
+### Incorporation with Python
 
 CodeSlide.net allows the integration of Python scripts to dynamically generate syntax for setting object occurrences. This feature enables users to use Python's powerful programming capabilities to control their presentations.
 
@@ -59,9 +62,9 @@ When compiled, the above script will produce the following output:
 
 > **NOTE**: The `<Python>` tag must be placed once, at the end of the script (after all `<index>` tags). This tag indicates that the enclosed script should be processed as Python code.
 
-# 2. Modifying an Occurrence's Appearance
+# Modifying an Occurrences' Appearance
 
-## a. Appearance Modification syntax
+### Appearance Modification syntax
 
 You can customize the appearance of object occurrences as follows.
 
@@ -75,7 +78,7 @@ This will override the appearance keys with new values. `appearanceKey1` is mand
 <index-> objectId1 = { appearanceKey1: newValue1 }, objectId2 = { appearanceKey1: newValue1 }
 ```
 
-## b. Appearance Keys
+### Appearance Keys
 
 Here is a list of appearance keys you can use to modify the properties of your objects:
 
