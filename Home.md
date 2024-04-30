@@ -1,5 +1,7 @@
 # CodeSlide Documentation
 
+![CodeSlide Thumbnail](https://imgur.com/1U2E6U7.jpg)
+
 Welcome to the official documentation for CodeSlide, the innovative presentation tool that integrates coding into the art of creating dynamic and engaging presentations. This documentation serves as a comprehensive guide for users to navigate through the features and functionalities of CodeSlide, enabling them to harness the full potential of coding to simplify the animation process in presentations.
 
 ## Purpose of Documentation
@@ -11,11 +13,11 @@ As you explore the pages of this documentation, you will find detailed informati
 ## Documentations
 To help you get the most out of CodeSlide, we’ve compiled a series of documentation pages that cover various aspects of the tool:
 
-- [Canvas Graphical Editor](): Learn how to add and adjust objects on your slides, from basic placements to advanced customizations
+- [Canvas Graphical Editor](): (Work in progress) Learn how to add and adjust objects on your slides, from basic placements to advanced customizations
 - [Code Editor](https://github.com/code-slide/ui/wiki/Code-Editor): Learn how to set object occurrences and modify their appearances
-- [Presentation Compiler](): Gain insights into the workings of the presentation compiler program, including instructions on compiling your presentation and troubleshooting tips
-- [Project Management](): Understand how to create, save, and manage your CodeSlide projects with this comprehensive guide on project operations.
-- [Advanced Features](): Explore the advanced features of CodeSlide.net, such as importing custom shapes and integrating LaTeX formulas, to fully leverage the capabilities of the tool.
+- [Presentation Compiler](): (Work in progress) Gain insights into the workings of the presentation compiler program, including instructions on compiling your presentation and troubleshooting tips 
+- [Project Management](): (Work in progress) Understand how to create, save, and manage your CodeSlide projects with this comprehensive guide on project operations.
+- [Advanced Features](): (Work in progress) Explore the advanced features of CodeSlide.net, such as importing custom shapes and integrating LaTeX formulas, to fully leverage the capabilities of the tool.
 
 ## Getting Started
 
